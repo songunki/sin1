@@ -1,0 +1,7 @@
+{
+  "name": "Shinil Special Lighting (신일특수조명)",
+  "description": "Professional special lighting solutions for stage, event, and architectural needs. Expertly crafted React application with AI-powered lighting consultation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
