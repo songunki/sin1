@@ -1,38 +1,38 @@
 
 import React from 'react';
-import Navbar from './components/Navbar';
-import Hero from './components/Hero';
-import ProductCard from './components/ProductCard';
-import LightingAssistant from './components/LightingAssistant';
-import { Product } from './types';
+import Navbar from './components/Navbar.tsx';
+import Hero from './components/Hero.tsx';
+import ProductCard from './components/ProductCard.tsx';
+import LightingAssistant from './components/LightingAssistant.tsx';
+import { Product } from './types.ts';
 
 const PRODUCTS: Product[] = [
   {
     id: '1',
     name: 'LED PAR 조명',
     description: '고휘도 RGBW LED를 탑재하여 선명한 색감과 강력한 광량을 자랑합니다. IP65 등급 방수로 야외 설치도 안심하고 진행하세요.',
-    imageUrl: 'https://picsum.photos/id/1015/800/600',
+    imageUrl: 'https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&q=80&w=800',
     category: 'LED Series'
   },
   {
     id: '2',
     name: '무빙 헤드 라이트',
     description: '초고속 팬/틸트 기능과 150W 고출력 LED로 화려한 무대 효과를 선사합니다. 정밀한 줌 렌즈와 프리즘 효과가 포함되어 있습니다.',
-    imageUrl: 'https://picsum.photos/id/1020/800/600',
+    imageUrl: 'https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&q=80&w=800',
     category: 'Moving Head'
   },
   {
     id: '3',
     name: 'RGB 레이저 프로젝터',
     description: '풀 컬러 애니메이션 레이저로 텍스트와 로고 투사가 가능합니다. ILDA 제어를 통해 전문가 수준의 레이저 쇼를 구현하세요.',
-    imageUrl: 'https://picsum.photos/id/1025/800/600',
+    imageUrl: 'https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&q=80&w=800',
     category: 'Laser'
   },
   {
     id: '4',
     name: '멀티 빔 조명',
     description: '수십 개의 빔이 동시에 출력되어 공간을 가득 채우는 박진감 넘치는 연출이 가능합니다. 사운드 연동 모드로 음악에 맞춰 춤춥니다.',
-    imageUrl: 'https://picsum.photos/id/1040/800/600',
+    imageUrl: 'https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&q=80&w=800',
     category: 'Effect'
   }
 ];
@@ -80,7 +80,7 @@ const App: React.FC = () => {
                 <div className="absolute -top-10 -left-10 w-40 h-40 bg-blue-100 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob"></div>
                 <div className="absolute -bottom-10 -right-10 w-40 h-40 bg-purple-100 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob animation-delay-2000"></div>
                 <img 
-                  src="https://picsum.photos/id/1048/800/800" 
+                  src="https://images.unsplash.com/photo-1505236858219-8359eb29e329?auto=format&fit=crop&q=80&w=800" 
                   alt="신일특수조명 사무실" 
                   className="rounded-3xl shadow-2xl relative z-10"
                 />
